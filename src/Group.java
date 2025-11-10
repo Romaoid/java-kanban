@@ -23,4 +23,18 @@ public class Group {
     public int getDuration() {
         return duration;
     }
+
+    @Override
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj == null || getClass() != obj.getClass()) {
+            return false;
+        }
+        Group group = (Group) obj;
+        return this.title.equals(group.title) &&
+                (this.age == group.age) &&
+                (this.duration == group.duration);
+    }
 }

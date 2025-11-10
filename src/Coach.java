@@ -24,4 +24,26 @@ public class Coach {
     public String getMiddleName() {
         return middleName;
     }
+
+    @Override
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj == null || getClass() != obj.getClass()) {
+            return false;
+        }
+        Coach coach = (Coach) obj;
+        return this.surname.equals(coach.surname) &&
+                this.name.equals(coach.name) &&
+                this.middleName.equals(coach.middleName);
+    }
+
+    @Override
+    public String toString() {
+        return "Тренер: " +
+                surname + " " +
+                name + " " +
+                middleName;
+    }
 }
