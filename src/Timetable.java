@@ -38,7 +38,7 @@ public class Timetable {
             return null;
         }
 
-        HashMap <Coach, Integer> counterOfTrainings = new HashMap<>();
+        HashMap<Coach, Integer> counterOfTrainings = new HashMap<>();
 
         for (DayOfWeek day : timetable.keySet()) {
             TreeMap<TimeOfDay, ArrayList<TrainingSession>> sessionsForDay = timetable.get(day);
