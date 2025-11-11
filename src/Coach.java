@@ -1,3 +1,5 @@
+import java.util.Objects;
+
 public class Coach {
 
     //фамилия
@@ -40,9 +42,13 @@ public class Coach {
     }
 
     @Override
+    public int hashCode() {
+        return Objects.hash(surname, name, middleName);
+    }
+
+    @Override
     public String toString() {
-        return "Тренер: " +
-                surname + " " +
+        return surname + " " +
                 name + " " +
                 middleName;
     }

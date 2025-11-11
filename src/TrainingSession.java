@@ -73,6 +73,6 @@ public class TrainingSession {
         return "Тренировка: " +
                 dayOfWeek + " " + timeOfDay + " " +
                 "\nГруппа: " + group.getTitle() +
-                "\n" + coach;
+                "\nТренер: " + coach;
     }
 }
